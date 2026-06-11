@@ -1,0 +1,48 @@
+MINI PROJECT PROMPT
+
+Design and implement a Menu-Driven 2D Graphics Editor in C Programming using a 2D character array as the drawing canvas.
+
+Requirements:
+
+1. Create a canvas using a two-dimensional character array.
+2. Initialize the entire canvas with the underscore character (_) representing an empty drawing area.
+3. Use the asterisk character (*) to represent graphical objects.
+4. Provide a menu-driven interface that allows the user to perform various drawing operations.
+5. Implement separate functions for:
+   • Drawing a Rectangle
+   • Drawing a Line
+   • Drawing a Triangle
+   • Drawing a Circle
+6. Allow users to:
+   • Add graphical objects to the canvas
+   • Delete existing graphical objects from the canvas
+   • Modify or redraw graphical objects at different positions and dimensions
+7. Implement a display function that prints the current state of the canvas on the screen.
+8. Store all graphical data directly in the 2D character array.
+9. Ensure proper boundary checking so that objects remain within the canvas limits.
+10. Use modular programming by dividing the program into reusable functions.
+11. Create a loop-based menu system that continues execution until the user selects Exit.
+12. Maintain clean code structure with appropriate comments and user-friendly prompts.
+
+Expected Features:
+• Canvas Creation and Initialization
+• Rectangle Drawing
+• Line Drawing
+• Triangle Drawing
+• Circle Drawing
+• Object Deletion
+• Object Modification
+• Canvas Display
+• Exit Option
+
+Implementation Details:
+• Language: C
+• Data Structure: 2D Character Array
+• Empty Pixel Representation: '_'
+• Filled Pixel Representation: '*'
+• Menu-Driven User Interface
+• Function-Based Modular Design
+
+Objective:
+The project demonstrates the implementation of basic computer graphics concepts using character-based rendering in C. It allows users to create, edit, delete, and visualize simple geometric shapes on a text-based canvas while practicing arrays, functions, loops, and menu-driven programming techniques.
+
